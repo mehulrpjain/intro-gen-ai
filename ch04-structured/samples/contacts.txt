@@ -1,0 +1,26 @@
+Hi all,
+
+Thanks for attending the Bengaluru product meetup last night. A few
+people asked for contact details, so here are the folks who presented
+and agreed to share:
+
+    Priya Narayan
+    Staff Engineer, Finigami
+    priya@finigami.example
+    +91 98100 11223
+
+    Marcus Lee
+    Founder at NorthLoop
+    marcus.lee@northloop.example
+    (415) 555-0142
+
+    Dr. Anika Sharma
+    Head of Research, OpenField Labs
+    anika.sharma@openfield.example
+    Mumbai, India
+
+The next meetup is on May 14. Please reach out directly if you want an
+intro.
+
+Best,
+Rahul

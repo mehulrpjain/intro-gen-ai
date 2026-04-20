@@ -1,0 +1,31 @@
+A few prompts to try with `python imagegen.py generate`.
+
+1. A minimalist wooden desk with a notebook, a fountain pen, and a mug
+   of coffee, editorial line art on an off-white background.
+
+2. Flat vector illustration of a small potted plant, two colors, soft
+   shadow, white background, centered composition.
+
+3. Cinematic photo of a rainy Tokyo alley at night, neon signs, shallow
+   depth of field, 35mm lens look.
+
+4. Cover illustration of a winding mountain path at sunrise, warm
+   palette, textured gouache feel, space at the top for a title.
+
+5. Product photo of a matte ceramic mug on a light oak table, soft
+   morning window light, clean background.
+
+6. Thumbnail-style icon of a book with a bookmark, flat vector, bold
+   outline, centered, solid pastel background.
+
+Try each one with different aspect ratios. 1:1 for avatars and icons,
+16:9 for banners, 4:5 for phone-friendly posts, 5:8 for book covers,
+9:16 for story-format images.
+
+Then try editing one of the outputs:
+
+    python imagegen.py edit --in mug.png --prompt "change the mug color to forest green" --out mug-green.png
+
+And ask the model to describe it:
+
+    python imagegen.py describe --in mug.png --question "What color is the mug?"
